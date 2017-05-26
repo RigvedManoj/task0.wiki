@@ -1,2 +1,1 @@
-![](https://www.redbubble.com/people/idkbutpuppies/works/17862227-peace-sign-emoji?p=art-prin)
-Welcome to the task0 wiki!
+![](https://ih1.redbubble.net/image.129961834.2227/flat,800x800,070,f.jpg)
